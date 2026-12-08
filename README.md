@@ -72,6 +72,10 @@ Axiamatic is an enterprise-transformation AI platform that aims to de-risk and a
 
 Everything profiled for Axiamatic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/axiamatic/](https://apis.io/providers/axiamatic/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Axiamatic API](https://apis.io/apis/axiamatic/axiamatic-api/) — Public documentation site for Axiamatic without a public machine-readable contract.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -88,22 +92,23 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.axiamatic.com/)
+- [Documentation](https://help.axiamatic.com/)
 - [Sign up](https://www.axiamatic.com/get-a-demo)
 - [Blog](https://www.axiamatic.com/blog)
 - [Privacy policy](https://www.axiamatic.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 12.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 12.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 4.8 |
-| Access clarity | 23.7 |
+| Access clarity | 23.4 |
 
 **Agent readiness 0.0** — human-only
 
@@ -128,6 +133,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 14.5** — Horizontal (data, software, accessibility, platform)
 
